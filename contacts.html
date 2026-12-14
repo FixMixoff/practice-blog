@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="главное меню">
+            <a href="./index.html">Главная</a>
+            <a href="./about.html">Обо мне</a>
+            <p id="currentpage" aria-current="page">Контакты</p>
+        </nav>
+    </header>
+    <main>
+        <h1>Форма для связи и контакты</h1>
+        <section>
+            <h2>Форма для связи</h2>
+            <form action="/contact-form" method="post" aria-label="форма обратной связи">
+                <label for="name">Имя / ник:</label>
+                <input type="text" id="name" required name="name">
+                <label for="email">Почта для обратной связи:</label>
+                <input type="email" id="email" required name="email">
+                <label for="msg-text">Содержание сообщения:</label>
+                <textarea name="msg-text" id="msg-text" placeholder="Введите сообщение..."></textarea>
+                <button type="submit">Отправить</button> <button type="reset">Сбросить</button>
+            </form>
+        </section>
+        <section>
+            <h2>Наш офис:</h2>
+            <iframe title="карта с расположением офиса" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1119.312427891595!2d37.66180738806723!3d55.869174904539136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b536c87e40b33b%3A0x3326a8ad10d12c41!2z0KLQmiDQoNCw0LTRg9C20L3Ri9C5!5e0!3m2!1sru!2sru!4v1797252515724!5m2!1sru!2sru" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+        <section>
+            <h2>Контакты:</h2>
+            <p>Телефон:</p>
+            <a href="tel:+79651973995">+7 (965) 197-39-95</a>
+            <p>Почта:</p>
+            <a href="mailto:fixmixoff@gmail.com">fixmixoff@gmail.com</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; FixMix industries, 2026</p>
+    </footer>
+</body>
+</html>

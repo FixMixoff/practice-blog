@@ -18,13 +18,13 @@
         <h1>Форма для связи и контакты</h1>
         <section>
             <h2>Форма для связи</h2>
-            <form action="/contact-form" method="post" aria-label="форма обратной связи">
+            <form method="post" aria-label="форма обратной связи">
                 <label for="name">Имя / ник:</label>
                 <input type="text" id="name" required name="name">
                 <label for="email">Почта для обратной связи:</label>
                 <input type="email" id="email" required name="email">
                 <label for="msg-text">Содержание сообщения:</label>
-                <textarea name="msg-text" id="msg-text" placeholder="Введите сообщение..."></textarea>
+                <textarea name="msg-text" id="msg-text" placeholder="Введите сообщение..." required></textarea>
                 <button type="submit">Отправить</button> <button type="reset">Сбросить</button>
             </form>
         </section>

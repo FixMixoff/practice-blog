@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Обо мне</title>
-    <link rel="stylesheet" href="./style.css">
+    <link id="css" rel="stylesheet" href="./style.css">
 </head>
 <body>
     <header>
@@ -13,6 +13,9 @@
             <p id="currentpage" aria-current="page">Обо мне</p>
             <a href="./contacts.html">Контакты</a>
         </nav>
+        <button onclick="document.getElementById('css').disabled ^= 1">
+        Вкл/выкл css
+        </button>
     </header>
     <main>
         <h1>Обо мне</h1>
